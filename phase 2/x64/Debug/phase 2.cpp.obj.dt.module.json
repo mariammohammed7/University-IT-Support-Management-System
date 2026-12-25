@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "phase 2\\x64\\Debug\\phase 2.obj",
+            "outputs": [
+                "phase 2\\x64\\Debug\\phase 2.cpp.obj.dt.module.json",
+                "phase 2\\x64\\Debug\\phase 2.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

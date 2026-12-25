@@ -1,0 +1,92 @@
+ CSAI 201 - Data Structures and Algorithms - Fall 2026
+ University IT Support Management System
+ Phase 2 - Workload Document
+
+Total Phase 2 weight: 60 points  ->  15 points per member
+
+ STUDENT 1 - Menna Ashraf Abdelfatah Omran (ID: 202509220)
+ Module: Event Processing                                  [15 points]
+ Phase 2 Item                                              Points
+ Request Arrival Handling (NR, SR, UR)                        3
+ Service Completion and Technician Release                    3
+ Waiting NR Cancellation                                      3
+ In-Service NR Cancellation                                   4
+ Ignored Cancellations and Same-Minute Cases                  2
+ TOTAL                                                       15
+
+ Code responsibility:
+   - Organizer::ReleaseArrivals
+   - Organizer::CompleteServices
+   - Organizer::ProcessCancellations
+   - NRQueue::CancelById
+   - BusyPriorityQueue::RemoveByTicketID
+   - Technician::Complete, Technician::Cancel
+
+ STUDENT 2 - Mariam Ahmad Rabea Ali (ID: 202510237)
+ Module: Assignment Logic                                  [15 points]
+ Phase 2 Item                                              Points
+ UR Priority Ordering (PR, QT, RID)                           3
+ UR Assignment (GT First, then ST)                            3
+ SR Assignment (FCFS, ST Only)                                2
+ NR Assignment (FCFS, GT Only)                                2
+ Eligible Technician Selection (Smallest ID)                  2
+ Assignment and Service Timing (AT, ST, FT, WT)               2
+ Prepare 6 Comprehensive Input Files with Outputs             1
+ TOTAL                                                       15
+
+ Code responsibility:
+   - ITUnit::AssignTickets
+   - urHigher, LowerTechnicianID (comparison functions)
+   - Technician::Assign
+   - ITUnit::InsertTicket, ITUnit::InsertTechnician
+   - The six sample input files and their output files
+
+ STUDENT 3 - Jana Abdelaziz Mohamed (ID: 202510193)
+ Module: Main Loop and System State                        [15 points]
+ Phase 2 Item                                              Points
+ Main Simulation Function (Organizer Loop)                    4
+ Initialization and File Loading                              2
+ Global Event Ordering                                        3
+ Busy Technician Management and Non-Preemption                2
+ Waiting Lists and Ticket State Transitions                   2
+ Time Advancement and Termination                             2
+ TOTAL                                                       15
+
+ Code responsibility:
+   - Organizer::RunPhase2
+   - Organizer::LoadFile
+   - Organizer::SimulationDone
+   - HigherBusyTechnician
+   - Queue, PriorityQueue (base data structures)
+   - ITUnit::Clear, ~ITUnit, ~Organizer (memory handling)
+
+ STUDENT 4 - Jana Mohamed Hassan Ali (ID: 202511534)
+ Module: Statistics, Output File and UI                    [15 points]
+ Phase 2 Item                                              Points
+ Statistics Collection (Request/Completion/Cancel Counts)     2
+ Waiting and Resolution Time Statistics                       2
+ Technician Busy Time and Utilization                         3
+ Location Statistics                                          1
+ Output File Writer and Sorting (FT, RID)                     3
+ Interactive Mode and Enter-to-Advance                        2
+ Silent Mode and Identical Output                             1
+ UI Print Functions and List Printing                         1
+ TOTAL                                                       15
+
+ Code responsibility:
+   - Organizer::WriteOut
+   - Statistics counters (SumNR/SR/UR, CompletedNR/SR/UR, CancelCount,
+     SumWT, SumRT, FinalTime)
+   - Location class (counters and getters)
+   - UI class (ReadMood, ReadFileName, ReadOutputFileName, PrintStatus,
+     WaitEnter, printStart, printEnd)
+   - BusyPriorityQueue::PrintTechnecianWithassignedTicket and the
+     print() functions of the lists
+
+ SUMMARY
+ Member                                  Module                       Points
+ Menna Ashraf Abdelfatah Omran           Event Processing               15
+ Mariam Ahmad Rabea Ali                  Assignment Logic               15
+ Jana Abdelaziz Mohamed                  Main Loop and System State     15
+ Jana Mohamed Hassan Ali                 Statistics, Output and UI      15
+ TOTAL                                                                  60
